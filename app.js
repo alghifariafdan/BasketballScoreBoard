@@ -9,7 +9,7 @@ const winPointOption = document.querySelector("#winpoint");
 
 let p1Score = 0;
 let p2Score = 0;
-let winPoint = 3;
+let winPoint = 100;
 let isGameOver = false;
 
 function reset() {
